@@ -74,7 +74,7 @@
       "format": " {:%F %B/%A |  %I:%M %p}",
     },
     "pulseaudio": {
-        "format": "{icon}   {volume}%",
+        "format": "{icon}  {volume}%",
         "tooltip": false,
         "format-muted": " Muted",
         "format-icons": {
@@ -84,7 +84,8 @@
             "phone": "",
             "portable": "",
             "car": "",
-            "default": ["", "", ""]
+            "default": [""],
+            //["", "",
         }
     },
 
