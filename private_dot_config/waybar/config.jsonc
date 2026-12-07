@@ -57,9 +57,10 @@
         }
     },
     "tray": {
-      "interval": 1,
+     // "interval": 1,
       "icon-size": 21,
-      "spacing": 10
+      "spacing": 10,
+      "show-passive-items": true
     },
     "network": {
       "interval": 2,

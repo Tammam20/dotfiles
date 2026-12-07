@@ -96,16 +96,13 @@ tooltip {
 
 #tray {
   background: rgba(40, 40, 40, 0.9);
-  border-radius: 4px;
-  border-width: 2px;
-  border-style: solid;
-  border-color: #4986dd;
-  margin-right: 4px;
-  margin-left: 4px;
-  padding-right: 8px;
-  padding-left: 9px;
-  padding-top: 2px;
-  color: #ffffff;
+      border-radius: 4px;
+      border-width: 2px;
+      border-style: solid;
+      border-color: #4986dd;
+      margin-left: 4px;
+      padding-right: 2px;
+      padding-left: 3px;
 }
 
 #network {

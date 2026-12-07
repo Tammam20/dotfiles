@@ -299,7 +299,7 @@ bindsym $mod+r mode "resize"
 	# Notifications
 	bindsym $mod+Shift+N exec swaync-client -t -sw
 
-exec dbus-update-activation-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway  >/dev/null 2>&1
+exec dbus-update-activation-environment --all  >/dev/null 2>&1
 
 #exec $HOME/pipewire-session.sh
 
@@ -308,7 +308,7 @@ exec pipewire >/dev/null 2>&1
 exec sleep 0.5 && pipewire-pulse >/dev/null 2>&1
 exec sleep 0.5 && wireplumber >/dev/null 2>&1
 
-exec gnome-keyring-daemon >/dev/null 2>&1
+#exec gnome-keyring-daemon >/dev/null 2>&1
 
 #exec lxqt-policykit-agent  >/dev/null 2>&1
 
