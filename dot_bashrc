@@ -38,6 +38,7 @@ source "$HOME/.bashrc"
 }
 
 alias cz=chezmoi
+alias fjk="pkill -f gnome-keyring-daemon"
 alias cra="chezmoi re-add"
 alias cza="chezmoi add"
 alias la="ls -al"
