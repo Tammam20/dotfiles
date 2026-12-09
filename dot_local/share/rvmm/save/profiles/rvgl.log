@@ -895,8 +895,8 @@ Loading: packs/game_files/models/cone.hul: Found
 Loading: packs/game_files/levels/frontend/bigscreen.m: Found
 Loading: packs/game_files/levels/frontend/bigscreen.hul: Not Found
 Loading: packs/game_files/levels/frontend/bigscreen.ncp: Not Found
-Loading: packs/game_files/gfx/muse1.bmp: Found
-Loading: packs/game_files/gfx/muse1.bmq: Found
+Loading: packs/game_files/gfx/toylite.bmp: Found
+Loading: packs/game_files/gfx/toylite.bmq: Found
 Loading: packs/game_files/levels/frontend/clockbody.m: Found
 Loading: packs/game_files/levels/frontend/clockbody.hul: Not Found
 Loading: packs/game_files/levels/frontend/clockbody.ncp: Not Found
@@ -971,41 +971,18 @@ Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/game_files/cars/wincar3/hull.hul: Found
 Loading: packs/game_files/redbook/track02.wav: Not Found
 Loading: packs/soundtrack/redbook/track02.ogg: Found
-Loading: [End Level Load] (1860 ms)
+Loading: [End Level Load] (1911 ms)
 Loading: packs/game_files/levels/frontend/frontend.txt: Not Found
 Loading: packs/rvgl_assets/cars/misc/carbox1.bmp: Found
 Loading: packs/rvgl_assets/cars/misc/carbox2.bmp: Found
 Loading: packs/rvgl_assets/cars/misc/carbox3.bmp: Found
 Loading: packs/rvgl_assets/cars/misc/carbox4.bmp: Found
 Loading: packs/rvgl_assets/cars/misc/carbox5.bmp: Found
-Loading: packs/game_files/levels/muse1/muse1.pan: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg3loco/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc7/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc9/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc11/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc8/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc10/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc12/carbox.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg6rc/carbox.bmp: Found
-Loading: packs/game_files/levels/muse1/muse1.pan: Found
-Loading: packs/game_files/levels/muse1/muse1.pan: Found
-Loading: packs/game_files/levels/muse1/muse1.pan: Found
-Loading: packs/game_files/levels/ship1/ship1.pan: Found
-Loading: packs/game_files/gfx/ship1.bmp: Found
-Loading: packs/game_files/gfx/ship1.bmq: Found
-Loading: packs/game_files/levels/ship1/reversed/ship1.pan: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.pan: Found
-Loading: packs/game_files/gfx/nhood2.bmp: Found
-Loading: packs/game_files/gfx/nhood2.bmq: Found
-Loading: packs/game_files/levels/toy2/reversed/toy2.pan: Found
-Loading: packs/game_files/gfx/toy2.bmp: Found
-Loading: packs/game_files/gfx/toy2.bmq: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.pan: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.pan: Found
+Loading: packs/game_files/levels/toylite/toylite.pan: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.pan: Found
+Loading: packs/game_files/gfx/wild_west1.bmp: Found
+Loading: packs/game_files/gfx/wild_west1.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.pan: Found
 Loading: profiles/rvgl.ini: Found
 Loading: profiles/tammam/profile.ini: Found
 Loading: profiles/tammam/nhood1.level: Found
@@ -1033,13 +1010,13 @@ Loading: packs/rvgl_assets/gfx/loadingb.bmp: Found
 Loading: packs/rvgl_assets/gfx/loadingb.bmq: Found
 Loading: packs/rvgl_assets/gfx/loadingc.bmp: Found
 Loading: packs/rvgl_assets/gfx/loadingc.bmq: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.pan: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.pan: Found
 Loading: packs/game_files/gfx/loadlevel1.bmp: Found
 Loading: packs/game_files/gfx/loadlevel2.bmp: Found
 Loading: packs/game_files/gfx/loadlevel3.bmp: Found
 Loading: packs/game_files/gfx/loadlevel4.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2.inf: Found
-Loading: packs/game_files/levels/nhood2/properties.txt: Not Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.inf: Found
+Loading: packs/game_files/levels/wild_west1/properties.txt: Not Found
 Loading: packs/game_files/gfx/fxpage1.bmp: Found
 Loading: packs/rvgl_assets/gfx/fxpage2.bmp: Found
 Loading: packs/game_files/gfx/fxpage3.bmp: Found
@@ -1049,107 +1026,96 @@ Loading: packs/game_files/gfx/envroll.bmp: Found
 Loading: packs/game_files/gfx/envroll.bmq: Found
 Loading: packs/rvgl_assets/cars/misc/shadow.bmp: Found
 Loading: packs/rvgl_assets/cars/misc/shadow.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2a.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2a.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2b.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2b.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2c.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2c.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2d.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2d.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2e.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2e.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2f.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2f.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2g.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2g.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2h.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2h.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2i.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2i.bmq: Found
-Loading: packs/game_files/levels/nhood2/nhood2j.bmp: Found
-Loading: packs/game_files/levels/nhood2/nhood2j.bmq: Found
-Loading: packs/rvgl_assets/levels/nhood2/nhood2.w: Found
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Warning: Fixing flawed world normal
-Loading: packs/game_files/levels/nhood2/nhood2.vis: Found
-World: Cubes 46  Buffers 1286  Groups 290
-Loading: packs/game_files/levels/nhood2/nhood2.rim: Found
-Loading: packs/game_files/levels/nhood2/table.prm: Found
-Loading: packs/game_files/levels/nhood2/table.ncp: Found
-Loading: packs/game_files/levels/nhood2/house2.prm: Found
-Loading: packs/game_files/levels/nhood2/house2.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/reed1.prm: Found
-Loading: packs/game_files/levels/nhood2/reed1.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/tree1.prm: Found
-Loading: packs/game_files/levels/nhood2/tree1.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/treetest1.prm: Found
-Loading: packs/game_files/levels/nhood2/treetest1.ncp: Found
-Loading: packs/game_files/levels/nhood2/bmw.prm: Found
-Loading: packs/game_files/levels/nhood2/bmw.ncp: Found
-Loading: packs/game_files/levels/nhood2/skate.prm: Found
-Loading: packs/game_files/levels/nhood2/skate.ncp: Found
-Loading: packs/game_files/levels/nhood2/bmw_w.prm: Found
-Loading: packs/game_files/levels/nhood2/bmw_w.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/stool.prm: Found
-Loading: packs/game_files/levels/nhood2/stool.ncp: Found
-Loading: packs/game_files/levels/nhood2/dogb.prm: Found
-Loading: packs/game_files/levels/nhood2/dogb.ncp: Found
-Loading: packs/game_files/levels/nhood2/sflower2.prm: Found
-Loading: packs/game_files/levels/nhood2/sflower2.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/reed3.prm: Found
-Loading: packs/game_files/levels/nhood2/reed3.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/tree2.prm: Found
-Loading: packs/game_files/levels/nhood2/tree2.ncp: Found
-Loading: packs/game_files/levels/nhood2/bin.prm: Found
-Loading: packs/game_files/levels/nhood2/bin.ncp: Found
-Loading: packs/game_files/levels/nhood2/hoop.prm: Found
-Loading: packs/game_files/levels/nhood2/hoop.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/sflower3.prm: Found
-Loading: packs/game_files/levels/nhood2/sflower3.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/ramp3.prm: Found
-Loading: packs/game_files/levels/nhood2/ramp3.ncp: Found
-Loading: packs/game_files/levels/nhood2/start.prm: Found
-Loading: packs/game_files/levels/nhood2/start.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/bmw2.prm: Found
-Loading: packs/game_files/levels/nhood2/bmw2.ncp: Found
-Loading: packs/game_files/levels/nhood2/sflower.prm: Found
-Loading: packs/game_files/levels/nhood2/sflower.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/dustbin.prm: Found
-Loading: packs/game_files/levels/nhood2/dustbin.ncp: Found
-Loading: packs/game_files/levels/nhood2/lampost.prm: Found
-Loading: packs/game_files/levels/nhood2/lampost.ncp: Found
-Loading: packs/game_files/levels/nhood2/reed2.prm: Found
-Loading: packs/game_files/levels/nhood2/reed2.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/pants.prm: Found
-Loading: packs/game_files/levels/nhood2/pants.ncp: Found
-Loading: packs/game_files/levels/nhood2/house1.prm: Found
-Loading: packs/game_files/levels/nhood2/house1.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.fin: Found
-Loading: packs/rvgl_assets/levels/nhood2/nhood2.ncp: Found
-Loading: packs/game_files/levels/nhood2/nhood2.lit: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.taz: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.fan: Found
-Loading: packs/game_files/levels/nhood2/nhood2.fld: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.pan: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.cam: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1a.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1a.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1b.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1b.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1c.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1c.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1d.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1d.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1e.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1e.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1f.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1f.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1g.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1g.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1h.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1h.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1i.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1i.bmq: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1j.bmp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1j.bmq: Found
+Loading: packs/rvgl_assets/levels/wild_west1/wild_west1.w: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.vis: Found
+World: Cubes 29  Buffers 565  Groups 160
+Loading: packs/game_files/levels/wild_west1/wild_west1.rim: Not Found
+Loading: packs/game_files/levels/wild_west1/hsign1.prm: Found
+Loading: packs/game_files/levels/wild_west1/hsign1.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/table.prm: Found
+Loading: packs/game_files/levels/wild_west1/table.ncp: Found
+Loading: packs/game_files/levels/wild_west1/plank2.prm: Found
+Loading: packs/game_files/levels/wild_west1/plank2.ncp: Found
+Loading: packs/game_files/levels/wild_west1/chest.prm: Found
+Loading: packs/game_files/levels/wild_west1/chest.ncp: Found
+Loading: packs/game_files/levels/wild_west1/chair2.prm: Found
+Loading: packs/game_files/levels/wild_west1/chair2.ncp: Found
+Loading: packs/game_files/levels/wild_west1/sign9.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign9.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/arrow.prm: Found
+Loading: packs/game_files/levels/wild_west1/arrow.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/rocking_chair2.prm: Found
+Loading: packs/game_files/levels/wild_west1/rocking_chair2.ncp: Found
+Loading: packs/game_files/levels/wild_west1/hsign3.prm: Found
+Loading: packs/game_files/levels/wild_west1/hsign3.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/hsign2.prm: Found
+Loading: packs/game_files/levels/wild_west1/hsign2.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/sign4.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign4.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/sign1.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign1.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/post.prm: Found
+Loading: packs/game_files/levels/wild_west1/post.ncp: Found
+Loading: packs/game_files/levels/wild_west1/chair.prm: Found
+Loading: packs/game_files/levels/wild_west1/chair.ncp: Found
+Loading: packs/game_files/levels/wild_west1/sign5.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign5.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/sign8.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign8.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/poster2.prm: Found
+Loading: packs/game_files/levels/wild_west1/poster2.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/flag.prm: Found
+Loading: packs/game_files/levels/wild_west1/flag.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/plank1.prm: Found
+Loading: packs/game_files/levels/wild_west1/plank1.ncp: Found
+Loading: packs/game_files/levels/wild_west1/pennant.prm: Found
+Loading: packs/game_files/levels/wild_west1/pennant.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/sign3.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign3.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/box1.prm: Found
+Loading: packs/game_files/levels/wild_west1/box1.ncp: Found
+Loading: packs/game_files/levels/wild_west1/barrel.prm: Found
+Loading: packs/game_files/levels/wild_west1/barrel.ncp: Found
+Loading: packs/game_files/levels/wild_west1/pennant2.prm: Found
+Loading: packs/game_files/levels/wild_west1/pennant2.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/coffin.prm: Found
+Loading: packs/game_files/levels/wild_west1/coffin.ncp: Found
+Loading: packs/game_files/levels/wild_west1/poster1.prm: Found
+Loading: packs/game_files/levels/wild_west1/poster1.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/bale.prm: Found
+Loading: packs/game_files/levels/wild_west1/bale.ncp: Found
+Loading: packs/game_files/levels/wild_west1/sign2.prm: Found
+Loading: packs/game_files/levels/wild_west1/sign2.ncp: Not Found
+Loading: packs/game_files/levels/wild_west1/box2.prm: Found
+Loading: packs/game_files/levels/wild_west1/box2.ncp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.fin: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.ncp: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.lit: Found
+Loading: packs/rvgl_assets/levels/wild_west1/wild_west1.taz: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.fan: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.fld: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.pan: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.cam: Found
 Loading: packs/rvgl_assets/models/go3.m: Found
 Loading: packs/game_files/models/go2.m: Found
 Loading: packs/game_files/models/go1.m: Found
@@ -1196,7 +1162,7 @@ Loading: packs/game_files/wavs/starfire.wav: Found
 Loading: packs/game_files/wavs/tvstatic.wav: Found
 Loading: packs/game_files/wavs/splash.wav: Found
 Loading: packs/game_files/wavs/honka.wav: Found
-Loading: packs/game_files/levels/nhood2/reversed/nhood2.tri: Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.tri: Found
 Loading: packs/game_files/models/pickup.m: Found
 Loading: packs/game_files/models/pickup.hul: Not Found
 Loading: packs/game_files/models/pickup.ncp: Not Found
@@ -1214,35 +1180,20 @@ Loading: packs/game_files/models/bomb.ncp: Not Found
 Loading: packs/game_files/models/star.m: Found
 Loading: packs/game_files/models/star.hul: Not Found
 Loading: packs/game_files/models/star.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/custom_animations.txt: Not Found
-Loading: packs/game_files/levels/nhood2/nhood2.fob: Found
-Warning: Generated 62 clouds (out of 64) before giving up
+Loading: packs/game_files/levels/wild_west1/custom_animations.txt: Not Found
+Loading: packs/game_files/levels/wild_west1/wild_west1.fob: Found
+Loading: packs/game_files/wavs/ghost/rattler.wav: Found
+Loading: packs/game_files/wavs/ghost/eagle1.wav: Found
+Loading: packs/game_files/wavs/ghost/bats.wav: Found
+Loading: packs/game_files/wavs/ghost/coyote1.wav: Found
+Loading: packs/game_files/models/tumble_weed.m: Found
+Loading: packs/game_files/models/tumble_weed.hul: Not Found
+Loading: packs/game_files/models/tumble_weed.ncp: Not Found
+Loading: packs/game_files/wavs/ghost/tumbweed.wav: Found
+Warning: Generated 56 clouds (out of 64) before giving up
 Loading: packs/game_files/gfx/clouds.bmp: Found
 Loading: packs/game_files/gfx/clouds.bmq: Found
-Loading: packs/game_files/models/stream.m: Found
-Loading: packs/game_files/models/stream.hul: Not Found
-Loading: packs/game_files/models/stream.ncp: Not Found
-Loading: packs/game_files/levels/nhood2/water.bmp: Found
-Loading: packs/game_files/levels/nhood2/water.bmq: Found
-Loading: packs/game_files/models/sphose.m: Found
-Loading: packs/game_files/models/sphose.hul: Not Found
-Loading: packs/game_files/models/sphose.ncp: Found
-Loading: packs/game_files/models/spbase.m: Found
-Loading: packs/game_files/models/spbase.hul: Not Found
-Loading: packs/game_files/models/spbase.ncp: Found
-Loading: packs/game_files/models/sphead.m: Found
-Loading: packs/game_files/models/sphead.hul: Not Found
-Loading: packs/game_files/models/sphead.ncp: Not Found
-Loading: packs/game_files/wavs/hood/sprink.wav: Found
-Loading: packs/game_files/wavs/hood/stream.wav: Found
-Loading: packs/game_files/models/n2trafficcone.m: Found
-Loading: packs/game_files/models/n2trafficcone.hul: Found
-Loading: packs/game_files/wavs/hood/roadcone.wav: Found
-Loading: packs/game_files/wavs/hood/birds1.wav: Found
-Loading: packs/game_files/wavs/hood/birds2.wav: Found
-Loading: packs/game_files/wavs/hood/birds3.wav: Found
-Loading: packs/game_files/wavs/hood/lawnmower.wav: Found
-Loading: packs/game_files/wavs/hood/dogbark.wav: Found
+Loading: packs/game_files/wavs/ghost/townbell.wav: Found
 Loading: packs/game_files/cars/toyeca/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
@@ -1256,34 +1207,53 @@ Loading: packs/game_files/cars/toyeca/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/game_files/cars/toyeca/hull.hul: Found
-Loading: packs/rvgl_dcpack/cars/tc8/parameters.txt: Found
+Loading: packs/game_files/cars/flag/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
-Loading: packs/rvgl_dcpack/cars/tc8/car.bmp: Found
-Loading: packs/rvgl_dcpack/cars/tc8/body.prm: Found
-Loading: packs/rvgl_dcpack/cars/tc8/wheelfl.prm: Found
-Loading: packs/rvgl_dcpack/cars/tc8/wheelfr.prm: Found
-Loading: packs/rvgl_dcpack/cars/tc8/wheelbl.prm: Found
-Loading: packs/rvgl_dcpack/cars/tc8/wheelbr.prm: Found
+Loading: packs/game_files/cars/flag/car.bmp: Found
+Loading: packs/game_files/cars/flag/car.bmq: Found
+Loading: packs/game_files/cars/flag/body.prm: Found
+Loading: packs/game_files/cars/flag/wheelfl.prm: Found
+Loading: packs/game_files/cars/flag/wheelfr.prm: Found
+Loading: packs/game_files/cars/flag/wheelbl.prm: Found
+Loading: packs/game_files/cars/flag/wheelbr.prm: Found
+Loading: packs/game_files/cars/flag/spring.prm: Found
+Loading: packs/game_files/cars/flag/axle.prm: Found
+Loading: packs/game_files/cars/flag/pin.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/rvgl_dcpack/cars/tc8/hull.hul: Found
-Loading: packs/game_files/cars/tc5/parameters.txt: Found
+Loading: packs/game_files/cars/flag/hull.hul: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
-Loading: packs/game_files/cars/tc5/caror.bmp: Found
-Loading: packs/game_files/cars/tc5/body.prm: Found
-Loading: packs/game_files/cars/tc5/wheelfl.prm: Found
-Loading: packs/game_files/cars/tc5/wheelfr.prm: Found
-Loading: packs/game_files/cars/tc5/wheelbl.prm: Found
-Loading: packs/game_files/cars/tc5/wheelbr.prm: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/bossvolt.bmp: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/shadow.bmp: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/shadow.bmq: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/body.prm: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/wheelfl.prm: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/wheelfr.prm: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/wheelbl.prm: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/game_files/cars/tc5/hull.hul: Found
+Loading: packs/rvgl_dcpack/cars/bossvolt/hull.hul: Found
+Loading: packs/game_files/cars/tc3/parameters.txt: Found
+Warning: Unrecognised word: "Handling"
+Warning: Unrecognised word: "50.000000"
+Loading: packs/game_files/cars/tc3/car.bmp: Found
+Loading: packs/game_files/cars/tc3/car.bmq: Found
+Loading: packs/game_files/cars/tc3/body.prm: Found
+Loading: packs/game_files/cars/tc3/wheelfl.prm: Found
+Loading: packs/game_files/cars/tc3/wheelfr.prm: Found
+Loading: packs/game_files/cars/tc3/wheelbl.prm: Found
+Loading: packs/game_files/cars/tc3/wheelbr.prm: Found
+Loading: packs/game_files/cars/misc/aerial.m: Found
+Loading: packs/game_files/cars/misc/aerialt.m: Found
+Loading: packs/game_files/cars/tc3/hull.hul: Found
 Loading: packs/rvgl_dcpack/cars/jg3loco/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
-Loading: packs/rvgl_dcpack/cars/jg3loco/car.bmp: Found
+Loading: packs/rvgl_dcpack/cars/jg3loco/caror.bmp: Found
 Loading: packs/rvgl_dcpack/cars/jg3loco/body.prm: Found
 Loading: packs/rvgl_dcpack/cars/jg3loco/wheelfl.prm: Found
 Loading: packs/rvgl_dcpack/cars/jg3loco/wheelfr.prm: Found
@@ -1292,6 +1262,31 @@ Loading: packs/rvgl_dcpack/cars/jg3loco/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/rvgl_dcpack/cars/jg3loco/hull.hul: Found
+Loading: packs/game_files/cars/adeon/parameters.txt: Found
+Warning: Unrecognised word: "Handling"
+Warning: Unrecognised word: "50.000000"
+Loading: packs/game_files/cars/adeon/car.bmp: Found
+Loading: packs/game_files/cars/adeon/car.bmq: Found
+Loading: packs/game_files/cars/adeon/body.prm: Found
+Loading: packs/game_files/cars/adeon/wheelfl.prm: Found
+Loading: packs/game_files/cars/adeon/wheelfr.prm: Found
+Loading: packs/game_files/cars/adeon/wheelbl.prm: Found
+Loading: packs/game_files/cars/adeon/wheelbr.prm: Found
+Loading: packs/game_files/cars/misc/aerial.m: Found
+Loading: packs/game_files/cars/misc/aerialt.m: Found
+Loading: packs/game_files/cars/adeon/hull.hul: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/parameters.txt: Found
+Warning: Unrecognised word: "Handling"
+Warning: Unrecognised word: "50.000000"
+Loading: packs/rvgl_dcpack/cars/jg1jg7/caror.bmp: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/body.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelfl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelfr.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelbl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelbr.prm: Found
+Loading: packs/game_files/cars/misc/aerial.m: Found
+Loading: packs/game_files/cars/misc/aerialt.m: Found
+Loading: packs/rvgl_dcpack/cars/jg1jg7/hull.hul: Found
 Loading: packs/game_files/cars/tc1/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
@@ -1331,80 +1326,6 @@ Loading: packs/rvgl_dcpack/cars/tc7/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/rvgl_dcpack/cars/tc7/hull.hul: Found
-Loading: packs/game_files/cars/adeon/parameters.txt: Found
-Warning: Unrecognised word: "Handling"
-Warning: Unrecognised word: "50.000000"
-Loading: packs/game_files/cars/adeon/car.bmp: Found
-Loading: packs/game_files/cars/adeon/car.bmq: Found
-Loading: packs/game_files/cars/adeon/body.prm: Found
-Loading: packs/game_files/cars/adeon/wheelfl.prm: Found
-Loading: packs/game_files/cars/adeon/wheelfr.prm: Found
-Loading: packs/game_files/cars/adeon/wheelbl.prm: Found
-Loading: packs/game_files/cars/adeon/wheelbr.prm: Found
-Loading: packs/game_files/cars/misc/aerial.m: Found
-Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/game_files/cars/adeon/hull.hul: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/parameters.txt: Found
-Warning: Unrecognised word: "Handling"
-Warning: Unrecognised word: "50.000000"
-Loading: packs/rvgl_dcpack/cars/jg1jg7/car.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/body.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelfl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelfr.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelbl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/wheelbr.prm: Found
-Loading: packs/game_files/cars/misc/aerial.m: Found
-Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/rvgl_dcpack/cars/jg1jg7/hull.hul: Found
-Loading: packs/game_files/cars/tc3/parameters.txt: Found
-Warning: Unrecognised word: "Handling"
-Warning: Unrecognised word: "50.000000"
-Loading: packs/game_files/cars/tc3/car.bmp: Found
-Loading: packs/game_files/cars/tc3/car.bmq: Found
-Loading: packs/game_files/cars/tc3/body.prm: Found
-Loading: packs/game_files/cars/tc3/wheelfl.prm: Found
-Loading: packs/game_files/cars/tc3/wheelfr.prm: Found
-Loading: packs/game_files/cars/tc3/wheelbl.prm: Found
-Loading: packs/game_files/cars/tc3/wheelbr.prm: Found
-Loading: packs/game_files/cars/misc/aerial.m: Found
-Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/game_files/cars/tc3/hull.hul: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/parameters.txt: Found
-Warning: Unrecognised word: "Handling"
-Warning: Unrecognised word: "50.000000"
-Loading: packs/rvgl_dcpack/cars/jg4snw35/car.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/body.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelfl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelfr.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelbl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelbr.prm: Found
-Loading: packs/game_files/cars/misc/aerial.m: Found
-Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/rvgl_dcpack/cars/jg4snw35/hull.hul: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/parameters.txt: Found
-Warning: Unrecognised word: "Handling"
-Warning: Unrecognised word: "50.000000"
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/caror.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/body.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelfl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelfr.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelbl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelbr.prm: Found
-Loading: packs/game_files/cars/misc/aerial.m: Found
-Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/rvgl_dcpack/cars/jg5purpxl/hull.hul: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/parameters.txt: Found
-Warning: Unrecognised word: "Handling"
-Warning: Unrecognised word: "50.000000"
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/car.bmp: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/body.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelfl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelfr.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelbl.prm: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelbr.prm: Found
-Loading: packs/game_files/cars/misc/aerial.m: Found
-Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/rvgl_dcpack/cars/jg2fulonx/hull.hul: Found
 Loading: packs/game_files/cars/amw/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
@@ -1418,19 +1339,42 @@ Loading: packs/game_files/cars/amw/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/game_files/cars/amw/hull.hul: Found
-Loading: packs/game_files/cars/sugo/parameters.txt: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
-Loading: packs/game_files/cars/sugo/car.bmp: Found
-Loading: packs/game_files/cars/sugo/car.bmq: Found
-Loading: packs/game_files/cars/sugo/body.prm: Found
-Loading: packs/game_files/cars/sugo/wheelfl.prm: Found
-Loading: packs/game_files/cars/sugo/wheelfr.prm: Found
-Loading: packs/game_files/cars/sugo/wheelbl.prm: Found
-Loading: packs/game_files/cars/sugo/wheelbr.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/car.bmp: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/body.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelfl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelfr.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelbl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
-Loading: packs/game_files/cars/sugo/hull.hul: Found
+Loading: packs/rvgl_dcpack/cars/jg4snw35/hull.hul: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/parameters.txt: Found
+Warning: Unrecognised word: "Handling"
+Warning: Unrecognised word: "50.000000"
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/car.bmp: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/body.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelfl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelfr.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelbl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/wheelbr.prm: Found
+Loading: packs/game_files/cars/misc/aerial.m: Found
+Loading: packs/game_files/cars/misc/aerialt.m: Found
+Loading: packs/rvgl_dcpack/cars/jg2fulonx/hull.hul: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/parameters.txt: Found
+Warning: Unrecognised word: "Handling"
+Warning: Unrecognised word: "50.000000"
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/car.bmp: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/body.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelfl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelfr.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelbl.prm: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/wheelbr.prm: Found
+Loading: packs/game_files/cars/misc/aerial.m: Found
+Loading: packs/game_files/cars/misc/aerialt.m: Found
+Loading: packs/rvgl_dcpack/cars/jg5purpxl/hull.hul: Found
 Loading: packs/game_files/cars/cougar/parameters.txt: Found
 Warning: Unrecognised word: "Handling"
 Warning: Unrecognised word: "50.000000"
@@ -1444,20 +1388,30 @@ Loading: packs/game_files/cars/cougar/wheelbr.prm: Found
 Loading: packs/game_files/cars/misc/aerial.m: Found
 Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/game_files/cars/cougar/hull.hul: Found
-Loading: packs/game_files/redbook/track04.wav: Not Found
-Loading: packs/soundtrack/redbook/track04.ogg: Found
-Loading: [End Level Load] (1993 ms)
-Warning: Object type 21 out of bounds at -4831, 22933, -3182
-Loading: packs/game_files/redbook/track05.wav: Not Found
-Loading: packs/soundtrack/redbook/track05.ogg: Found
-Warning: Object type 21 out of bounds at -9240, 22827, -29473
-Loading: packs/game_files/redbook/track03.wav: Not Found
-Loading: packs/soundtrack/redbook/track03.ogg: Found
-Loading: packs/game_files/redbook/track04.wav: Not Found
-Loading: packs/soundtrack/redbook/track04.ogg: Found
-Loading: packs/game_files/redbook/track05.wav: Not Found
-Loading: packs/soundtrack/redbook/track05.ogg: Found
-Loading: profiles/tammam/nhood2.level: Found
+Loading: packs/game_files/cars/sugo/parameters.txt: Found
+Warning: Unrecognised word: "Handling"
+Warning: Unrecognised word: "50.000000"
+Loading: packs/game_files/cars/sugo/car.bmp: Found
+Loading: packs/game_files/cars/sugo/car.bmq: Found
+Loading: packs/game_files/cars/sugo/body.prm: Found
+Loading: packs/game_files/cars/sugo/wheelfl.prm: Found
+Loading: packs/game_files/cars/sugo/wheelfr.prm: Found
+Loading: packs/game_files/cars/sugo/wheelbl.prm: Found
+Loading: packs/game_files/cars/sugo/wheelbr.prm: Found
+Loading: packs/game_files/cars/misc/aerial.m: Found
+Loading: packs/game_files/cars/misc/aerialt.m: Found
+Loading: packs/game_files/cars/sugo/hull.hul: Found
+Loading: packs/game_files/redbook/track12.wav: Not Found
+Loading: packs/soundtrack/redbook/track12.ogg: Found
+Loading: [End Level Load] (2457 ms)
+Loading: packs/game_files/redbook/track12.wav: Not Found
+Loading: packs/soundtrack/redbook/track12.ogg: Found
+Loading: packs/game_files/redbook/track12.wav: Not Found
+Loading: packs/soundtrack/redbook/track12.ogg: Found
+Warning: Object type 21 out of bounds at -1821, 23055, 20322
+Loading: packs/game_files/redbook/track12.wav: Not Found
+Loading: packs/soundtrack/redbook/track12.ogg: Found
+Loading: profiles/tammam/wild_west1.level: Found
 Loading: [Begin Level Load]
 Loading: packs/rvgl_assets/gfx/font.bmo: Found
 Loading: packs/game_files/gfx/spru.bmp: Found
@@ -1653,8 +1607,8 @@ Loading: packs/game_files/models/cone.hul: Found
 Loading: packs/game_files/levels/frontend/bigscreen.m: Found
 Loading: packs/game_files/levels/frontend/bigscreen.hul: Not Found
 Loading: packs/game_files/levels/frontend/bigscreen.ncp: Not Found
-Loading: packs/game_files/gfx/nhood2.bmp: Found
-Loading: packs/game_files/gfx/nhood2.bmq: Found
+Loading: packs/game_files/gfx/wild_west1.bmp: Found
+Loading: packs/game_files/gfx/wild_west1.bmq: Found
 Loading: packs/game_files/levels/frontend/clockbody.m: Found
 Loading: packs/game_files/levels/frontend/clockbody.hul: Not Found
 Loading: packs/game_files/levels/frontend/clockbody.ncp: Not Found
@@ -1729,7 +1683,7 @@ Loading: packs/game_files/cars/misc/aerialt.m: Found
 Loading: packs/game_files/cars/wincar3/hull.hul: Found
 Loading: packs/game_files/redbook/track02.wav: Not Found
 Loading: packs/soundtrack/redbook/track02.ogg: Found
-Loading: [End Level Load] (1229 ms)
+Loading: [End Level Load] (1339 ms)
 Loading: packs/game_files/levels/frontend/frontend.txt: Not Found
 Loading: packs/rvgl_assets/cars/misc/carbox1.bmp: Found
 Loading: packs/rvgl_assets/cars/misc/carbox2.bmp: Found
