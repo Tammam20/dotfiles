@@ -322,7 +322,7 @@ exec swaync  >/dev/null 2>&1
 #exec sleep 0.6 && waybar  >/dev/null 2>&1
 
 # clipboard content manager
-exec wl-paste --type text --watch cliphist store  >/dev/null 2>&1
+copyq --start-server
 
 # bluetooth 
 #exec blueman-applet  >/dev/null 2>&1

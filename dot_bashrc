@@ -28,16 +28,6 @@ unset rc
 alias cls=clear
 alias ff=fastfetch
 
-function gitcommit {
-	# LANG=C.UTF-8 or any UTF-8 English locale supported by your OS may be used
-	LANG=C git -c color.status=false status \
-	| sed -n -r -e '1,/Changes to be committed:/ d' \
-	            -e '1,1 d' \
-	            -e '/^Untracked files:/,$ d' \
-	            -e 's/^\s*//' \
-	            -e '/./p' \
-	| git commit -F -
-}
 
 function rced {
 $EDITOR "$HOME/.bashrc"
@@ -47,14 +37,14 @@ source "$HOME/.bashrc"
 
 alias cz=chezmoi
 alias fjk="pkill -f gnome-keyring-daemon"
-alias cra="chezmoi re-add"
+alias cpa="chezmoi push"
 alias cza="chezmoi add"
 alias la="ls -al"
 alias ll="ls -al"
 
 function gup {
 git add .
-gitcommit
+#gitcommit
 git push
 }
 
