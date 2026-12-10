@@ -45,7 +45,8 @@
     },
    "backlight": {
         "format": "{icon} {percent}%",
-        "format-icons": ["", "", "", "", "", "", "", "", ""]
+        "format-icons": ["", "", "", "", "", "", "", "", ""],
+        "tooltip": false
     },
     "idle_inhibitor": {
         "tooltip": false,
@@ -73,6 +74,7 @@
     },
     "clock": {
       "format": " {:%F %B/%A |  %I:%M %p}",
+      "tooltip": false,
     },
     "pulseaudio": {
         "format": "{icon}  {volume}%",
@@ -100,6 +102,7 @@
         "format-full": "{icon} {capacity}%",
         "format-charging": "󰃨 {capacity}%",
         "format-plugged": " {capacity}%",
-        "format-icons": ["", "", "", "", ""]
+        "format-icons": ["", "", "", "", ""],
+        "tooltip": false
     },
 }
