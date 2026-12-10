@@ -291,10 +291,10 @@ bindsym $mod+r mode "resize"
 	bindsym --locked XF86Keyboard input type:keyboard xkb_switch_layout next
 
 	# search(copy)
-	bindsym $mod+Shift+V exec cliphist list | wmenu | cliphist decode | wl-copy
+	bindsym $mod+Shift+V exec copyq toggle
 
 	# search(delete)
-	bindsym $mod+Alt+V exec cliphist list | wmenu | cliphist delete
+	#bindsym $mod+Alt+V exec cliphist list | wmenu | cliphist delete
 
 	# Notifications
 	bindsym $mod+Shift+N exec swaync-client -t -sw
@@ -322,7 +322,7 @@ exec swaync  >/dev/null 2>&1
 #exec sleep 0.6 && waybar  >/dev/null 2>&1
 
 # clipboard content manager
-copyq --start-server
+exec copyq  >/dev/null 2>&1
 
 # bluetooth 
 #exec blueman-applet  >/dev/null 2>&1

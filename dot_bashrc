@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Source global definitions
 
-if [ -f /etc/bashrc ]; then
+if [  -f /etc/bashrc ]; then
 	# shellcheck source=/etc/bashrc
     source /etc/bashrc
 fi
@@ -74,23 +74,23 @@ nup
 }
 
 function batfix {
-if [ -f /sys/class/power_supply/BAT1/charge_control_start_threshold ]; then
+if [  -f /sys/class/power_supply/BAT1/charge_control_start_threshold ]; then
 	echo "Modify the start threshold of BAT1"
     sudoedit /sys/class/power_supply/BAT1/charge_control_start_threshold
     echo "BAT1 start threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
 fi
 
-if [ -f /sys/class/power_supply/BAT1/charge_control_end_threshold ]; then
+if [  -f /sys/class/power_supply/BAT1/charge_control_end_threshold ]; then
 	echo "Modify the start threshold of BAT1"
     sudoedit /sys/class/power_supply/BAT1/charge_control_start_threshold
     echo "BAT1 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
 fi
-if [ -f /sys/class/power_supply/BAT1/charge_control_start_threshold ]; then
+if [  -f /sys/class/power_supply/BAT2/charge_control_start_threshold ]; then
 	echo "Modify the start threshold of BAT2"
     sudoedit /sys/class/power_supply/BAT2/charge_control_start_threshold
     echo "BAT2 start threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
 fi
-if [ -f /sys/class/power_supply/BAT1/charge_control_end_threshold ]; then
+if [  -f /sys/class/power_supply/BAT2/charge_control_end_threshold ]; then
 	echo "Modify the start threshold of BAT2"
     sudoedit /sys/class/power_supply/BAT2/charge_control_end_threshold
     echo "BAT2 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
