@@ -37,14 +37,14 @@ source "$HOME/.bashrc"
 
 alias cz=chezmoi
 alias fjk="pkill -f gnome-keyring-daemon"
-alias cpa="chezmoi push"
+alias cra="chezmoi re-add"
 alias cza="chezmoi add"
 alias la="ls -al"
 alias ll="ls -al"
 
 function gup {
 git add .
-#gitcommit
+git commit -m "$(git status --porcelain)"
 git push
 }
 
@@ -74,21 +74,27 @@ nup
 }
 
 function batfix {
-echo "Modify the start threshold of BAT1"
-sudoedit /sys/class/power_supply/BAT1/charge_control_start_threshold
-echo "/sys/class/power_supply/BAT1/charge_control_start_threshold" = "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+if [ -f /sys/class/power_supply/BAT1/charge_control_start_threshold ]; then
+	echo "Modify the start threshold of BAT1"
+    sudoedit /sys/class/power_supply/BAT1/charge_control_start_threshold
+    echo "BAT1 start threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+fi
 
-echo "Modify the stop threshold of BAT1"
-sudoedit /sys/class/power_supply/BAT1/charge_control_end_threshold
-echo "/sys/class/power_supply/BAT1/charge_control_end_threshold" = "$(cat /sys/class/power_supply/BAT1/charge_control_end_threshold)"
-
-echo "Modify the start threshold of BAT2"
-sudoedit /sys/class/power_supply/BAT2/charge_control_start_threshold
-echo "/sys/class/power_supply/BAT2/charge_control_start_threshold" = "$(cat /sys/class/power_supply/BAT2/charge_control_start_threshold)"
-
-echo "Modify the stop threshold of BAT2"
-sudoedit /sys/class/power_supply/BAT2/charge_control_end_threshold
-echo "/sys/class/power_supply/BAT2/charge_control_end_threshold" = "$(cat /sys/class/power_supply/BAT2/charge_control_end_threshold)"
+if [ -f /sys/class/power_supply/BAT1/charge_control_end_threshold ]; then
+	echo "Modify the start threshold of BAT1"
+    sudoedit /sys/class/power_supply/BAT1/charge_control_start_threshold
+    echo "BAT1 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+fi
+if [ -f /sys/class/power_supply/BAT1/charge_control_start_threshold ]; then
+	echo "Modify the start threshold of BAT2"
+    sudoedit /sys/class/power_supply/BAT2/charge_control_start_threshold
+    echo "BAT2 start threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+fi
+if [ -f /sys/class/power_supply/BAT1/charge_control_end_threshold ]; then
+	echo "Modify the start threshold of BAT2"
+    sudoedit /sys/class/power_supply/BAT2/charge_control_end_threshold
+    echo "BAT2 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+fi
 }
 
 function ngc {
