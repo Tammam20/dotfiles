@@ -81,9 +81,9 @@ if [  -f /sys/class/power_supply/BAT1/charge_control_start_threshold ]; then
 fi
 
 if [  -f /sys/class/power_supply/BAT1/charge_control_end_threshold ]; then
-	echo "Modify the start threshold of BAT1"
-    sudoedit /sys/class/power_supply/BAT1/charge_control_start_threshold
-    echo "BAT1 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+	echo "Modify the end threshold of BAT1"
+    sudoedit /sys/class/power_supply/BAT1/charge_control_end_threshold
+    echo "BAT1 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_end_threshold)"
 fi
 if [  -f /sys/class/power_supply/BAT2/charge_control_start_threshold ]; then
 	echo "Modify the start threshold of BAT2"
@@ -91,9 +91,9 @@ if [  -f /sys/class/power_supply/BAT2/charge_control_start_threshold ]; then
     echo "BAT2 start threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
 fi
 if [  -f /sys/class/power_supply/BAT2/charge_control_end_threshold ]; then
-	echo "Modify the start threshold of BAT2"
+	echo "Modify the end threshold of BAT2"
     sudoedit /sys/class/power_supply/BAT2/charge_control_end_threshold
-    echo "BAT2 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_start_threshold)"
+    echo "BAT2 end threshhold is " "$(cat /sys/class/power_supply/BAT1/charge_control_end_threshold)"
 fi
 }
 
